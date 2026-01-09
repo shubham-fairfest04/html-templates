@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTF Appreciation Certificate</title>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .certificate-container {
+            width: 90vw;
+            height: 90vh;
+            max-width: 1120px;
+            max-height: 800px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .background-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            z-index: 1;
+        }
+
+        .certificate-content {
+            height: 100%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .certificate-content {
+            height: 100%;
+            position: relative;
+        }
+
+        .top-section {
+            position: absolute;
+            top: 7%;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+        }
+
+        .logo-image {
+            margin-top: 5%;
+            width: 50%;
+            height: auto;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cert-text-image {
+            margin-top: 5%;
+            width: 85%;
+            height: auto;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .presented-text-image {
+            margin-top: 5%;
+            width: 50%;
+            height: auto;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .appreciation-text {
+            position: absolute;
+            top: 56%;
+            width: 90%;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            font-family: 'RalewayBold', sans-serif;
+            font-size: 40px;
+            font-weight: bold;
+            color: #000;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .event-line {
+            position: absolute;
+            top: 63%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60%;
+            max-width: 575px;
+            height: 1.3px;
+            background: #333;
+        }
+
+        .event-details {
+            position: absolute;
+            top: 65%;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            color: #555;
+            line-height: 1.4;
+            letter-spacing: 0.9px;
+            width: 80%;
+            max-width: 600px;
+        }
+
+        .event-details p {
+            font-size: 17px;
+            font-weight: 400;
+            font-family: 'Raleway', sans-serif;
+        }
+
+        .signature-section {
+            position: absolute;
+            bottom: 9%;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+        }
+
+        .signature-image {
+            width: 35%;
+            height: auto;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="certificate-container">
+        <img src="assets/Bg.jpg" alt="Certificate Background" class="background-image">
+        <div class="certificate-content">
+            <div class="top-section">
+                <img src="assets/Logo.png" alt="TTF Logo" class="logo-image">
+                <img src="assets/Appreciation Cert Text.png" alt="Appreciation Certificate Text" class="cert-text-image">
+                <img src="assets/Presented to text.png" alt="Presented to text" class="presented-text-image">
+            </div>
+
+            <div class="appreciation-text">Fairfest Media Limited 2025</div>
+            <div class="event-line"></div>
+            <div class="event-details">
+                <p>Participated in TTF Ahmedabad</p>
+                <p>Mahatma Mandir Convention & Exhibition Centre, Gandhinagar</p>
+                <p>31st July to 2nd August, 2025.</p>
+            </div>
+
+            <div class="signature-section">
+                <img src="assets/Signature.png" alt="Signature" class="signature-image">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

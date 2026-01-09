@@ -1,0 +1,1538 @@
+{
+  "_id": {
+    "$oid": "68ee3c8ce61b6d2cb89522ab"
+  },
+  "eventId": {
+    "$oid": "67f812e888f0c566d8d58c8a"
+  },
+  "form_value": "otm2026-local_corporate",
+  "is_paid": false,
+  "form_data": {
+    "title": "OTM 2026 — Local Corporate Hosted Buyer Application",
+    "logo": "https://api.surveyjs.io/private/Surveys/files?name=ab495fad-fac5-4817-828c-186b0d32e14e",
+    "description": "For assistance with the form, reach out to us at contact@fairfest.in or call +(91)(22) 4555 8555",
+    "completedHtml": "<h3>Thank you for completing the survey, you will be redirected to the payment page</h3>",
+    "pages": [
+      {
+        "name": "page1",
+        "elements": [
+          {
+            "type": "paneldynamic",
+            "name": "Your Details:",
+            "title": "Your Details:",
+            "renderMode": "list",
+            "allowAddPanel": false,
+            "allowRemovePanel": false,
+            "panelCount": 1,
+            "isRequired": true,
+            "description": "To edit your personal details, navigate to the previous screen using <a href='/details-page'>Go Back</a>.",
+            "templateElements": [
+              {
+                "type": "text",
+                "name": "text1",
+                "title": "Name",
+                "readOnly": true,
+                "displayColumn": {
+                  "shortTitle": "Name",
+                  "columnName": "text1",
+                  "enabled": true,
+                  "sortable": false,
+                  "isGroup": false,
+                  "type": "text"
+                }
+              },
+              {
+                "type": "text",
+                "name": "text2",
+                "title": "Designation",
+                "readOnly": true,
+                "startWithNewLine": false,
+                "displayColumn": {
+                  "shortTitle": "Designation",
+                  "columnName": "text2",
+                  "enabled": true,
+                  "sortable": false,
+                  "isGroup": false,
+                  "type": "text"
+                }
+              },
+              {
+                "type": "text",
+                "name": "text3",
+                "title": "Company Name",
+                "readOnly": true,
+                "displayColumn": {
+                  "shortTitle": "Company Name",
+                  "columnName": "text3",
+                  "enabled": true,
+                  "sortable": false,
+                  "isGroup": false,
+                  "type": "text"
+                }
+              },
+              {
+                "type": "text",
+                "name": "text6",
+                "title": "Pin Code",
+                "readOnly": true,
+                "startWithNewLine": false,
+                "displayColumn": {
+                  "shortTitle": "Pin Code",
+                  "columnName": "text6",
+                  "enabled": true,
+                  "sortable": false,
+                  "isGroup": false,
+                  "type": "text"
+                }
+              },
+              {
+                "type": "text",
+                "name": "text7",
+                "title": "City",
+                "readOnly": true,
+                "displayColumn": {
+                  "shortTitle": "City",
+                  "columnName": "text7",
+                  "enabled": true,
+                  "sortable": false,
+                  "isGroup": false,
+                  "type": "text"
+                }
+              },
+              {
+                "type": "text",
+                "name": "text8",
+                "title": "State",
+                "readOnly": true,
+                "startWithNewLine": false,
+                "displayColumn": {
+                  "shortTitle": "State",
+                  "columnName": "text8",
+                  "enabled": true,
+                  "sortable": false,
+                  "isGroup": false,
+                  "type": "text"
+                }
+              }
+            ],
+            "displayColumn": {
+              "shortTitle": "Your Details:",
+              "columnName": "Your Details:",
+              "enabled": false,
+              "sortable": false,
+              "isGroup": true,
+              "type": "table"
+            }
+          },
+          {
+            "type": "multipletext",
+            "name": "utm_medium",
+            "visible": false,
+            "title": "UTM link",
+            "items": [
+              {
+                "name": "text1",
+                "title": "Source"
+              },
+              {
+                "name": "text2",
+                "title": "Medium"
+              }
+            ],
+            "displayColumn": {
+              "shortTitle": "UTM link",
+              "columnName": "utm_medium",
+              "enabled": false,
+              "sortable": false,
+              "isGroup": false,
+              "type": "table"
+            }
+          },
+          {
+            "type": "dropdown",
+            "name": "Country Code",
+            "title": "Select Country Code",
+            "isRequired": true,
+            "readOnly": true,
+            "choices": [
+              {
+                "value": "Item 1",
+                "text": "United States (+1)"
+              },
+              {
+                "value": "Item 2",
+                "text": "India (+91)"
+              },
+              {
+                "value": "Item 3",
+                "text": "United Kingdom (+44)"
+              },
+              {
+                "value": "Item 4",
+                "text": "France (+33)"
+              },
+              {
+                "value": "Item 5",
+                "text": "Saudi Arabia (+966)"
+              },
+              {
+                "value": "Item 6",
+                "text": "Afghanistan (+93)"
+              },
+              {
+                "value": "Item 7",
+                "text": "Albania (+355)"
+              },
+              {
+                "value": "Item 8",
+                "text": "Algeria (+213)"
+              },
+              {
+                "value": "Item 9",
+                "text": "Andorra (+376)"
+              },
+              {
+                "value": "Item 10",
+                "text": "Angola (+244)"
+              },
+              {
+                "value": "Item 11",
+                "text": "Antigua and Barbuda (+1-268)"
+              },
+              {
+                "value": "Item 12",
+                "text": "Argentina (+54)"
+              },
+              {
+                "value": "Item 13",
+                "text": "Armenia (+374)"
+              },
+              {
+                "value": "Item 14",
+                "text": "Australia (+61)"
+              },
+              {
+                "value": "Item 15",
+                "text": "Austria (+43)"
+              },
+              {
+                "value": "Item 16",
+                "text": "Azerbaijan (+994)"
+              },
+              {
+                "value": "Item 17",
+                "text": "Bahamas (+1-242)"
+              },
+              {
+                "value": "Item 18",
+                "text": "Bahrain (+973)"
+              },
+              {
+                "value": "Item 19",
+                "text": "Bangladesh (+880)"
+              },
+              {
+                "value": "Item 20",
+                "text": "Barbados (+1-246)"
+              },
+              {
+                "value": "Item 21",
+                "text": "Belarus (+375)"
+              },
+              {
+                "value": "Item 22",
+                "text": "Belgium (+32)"
+              },
+              {
+                "value": "Item 23",
+                "text": "Belize (+501)"
+              },
+              {
+                "value": "Item 24",
+                "text": "Benin (+229)"
+              },
+              {
+                "value": "Item 25",
+                "text": "Bhutan (+975)"
+              },
+              {
+                "value": "Item 26",
+                "text": "Bolivia (+591)"
+              },
+              {
+                "value": "Item 27",
+                "text": "Bosnia and Herzegovina (+387)"
+              },
+              {
+                "value": "Item 28",
+                "text": "Botswana (+267)"
+              },
+              {
+                "value": "Item 29",
+                "text": "Brazil (+55)"
+              },
+              {
+                "value": "Item 30",
+                "text": "Brunei (+673)"
+              },
+              {
+                "value": "Item 31",
+                "text": "Bulgaria (+359)"
+              },
+              {
+                "value": "Item 32",
+                "text": "Burkina Faso (+226)"
+              },
+              {
+                "value": "Item 33",
+                "text": "Burundi (+257)"
+              },
+              {
+                "value": "Item 34",
+                "text": "Cabo Verde (+238)"
+              },
+              {
+                "value": "Item 35",
+                "text": "Cambodia (+855)"
+              },
+              {
+                "value": "Item 36",
+                "text": "Cameroon (+237)"
+              },
+              {
+                "value": "Item 37",
+                "text": "Canada (+1)"
+              },
+              {
+                "value": "Item 38",
+                "text": "Central African Republic (+236)"
+              },
+              {
+                "value": "Item 39",
+                "text": "Chad (+235)"
+              },
+              {
+                "value": "Item 40",
+                "text": "Chile (+56)"
+              },
+              {
+                "value": "Item 41",
+                "text": "China (+86)"
+              },
+              {
+                "value": "Item 42",
+                "text": "Colombia (+57)"
+              },
+              {
+                "value": "Item 43",
+                "text": "Comoros (+269)"
+              },
+              {
+                "value": "Item 44",
+                "text": "Congo (+242)"
+              },
+              {
+                "value": "Item 45",
+                "text": "Costa Rica (+506)"
+              },
+              {
+                "value": "Item 46",
+                "text": "Croatia (+385)"
+              },
+              {
+                "value": "Item 47",
+                "text": "Cuba (+53)"
+              },
+              {
+                "value": "Item 48",
+                "text": "Cyprus (+357)"
+              },
+              {
+                "value": "Item 49",
+                "text": "Czech Republic (+420)"
+              },
+              {
+                "value": "Item 50",
+                "text": "Denmark (+45)"
+              },
+              {
+                "value": "Item 51",
+                "text": "Djibouti (+253)"
+              },
+              {
+                "value": "Item 52",
+                "text": "Dominica (+1-767)"
+              },
+              {
+                "value": "Item 53",
+                "text": "Dominican Republic (+1-809, +1-829, +1-849)"
+              },
+              {
+                "value": "Item 54",
+                "text": "Ecuador (+593)"
+              },
+              {
+                "value": "Item 55",
+                "text": "Egypt (+20)"
+              },
+              {
+                "value": "Item 56",
+                "text": "El Salvador (+503)"
+              },
+              {
+                "value": "Item 57",
+                "text": "Equatorial Guinea (+240)"
+              },
+              {
+                "value": "Item 58",
+                "text": "Eritrea (+291)"
+              },
+              {
+                "value": "Item 59",
+                "text": "Estonia (+372)"
+              },
+              {
+                "value": "Item 60",
+                "text": "Eswatini (+268)"
+              },
+              {
+                "value": "Item 61",
+                "text": "Ethiopia (+251)"
+              },
+              {
+                "value": "Item 62",
+                "text": "Fiji (+679)"
+              },
+              {
+                "value": "Item 63",
+                "text": "Finland (+358)"
+              },
+              {
+                "value": "Item 64",
+                "text": "Gabon (+241)"
+              },
+              {
+                "value": "Item 65",
+                "text": "Gambia (+220)"
+              },
+              {
+                "value": "Item 66",
+                "text": "Georgia (+995)"
+              },
+              {
+                "value": "Item 67",
+                "text": "Germany (+49)"
+              },
+              {
+                "value": "Item 68",
+                "text": "Ghana (+233)"
+              },
+              {
+                "value": "Item 69",
+                "text": "Greece (+30)"
+              },
+              {
+                "value": "Item 70",
+                "text": "Grenada (+1-473)"
+              },
+              {
+                "value": "Item 71",
+                "text": "Guatemala (+502)"
+              },
+              {
+                "value": "Item 72",
+                "text": "Guinea (+224)"
+              },
+              {
+                "value": "Item 73",
+                "text": "Guinea-Bissau (+245)"
+              },
+              {
+                "value": "Item 74",
+                "text": "Guyana (+592)"
+              },
+              {
+                "value": "Item 75",
+                "text": "Haiti (+509)"
+              },
+              {
+                "value": "Item 76",
+                "text": "Honduras (+504)"
+              },
+              {
+                "value": "Item 77",
+                "text": "Hungary (+36)"
+              },
+              {
+                "value": "Item 78",
+                "text": "Iceland (+354)"
+              },
+              {
+                "value": "Item 79",
+                "text": "Indonesia (+62)"
+              },
+              {
+                "value": "Item 80",
+                "text": "Iran (+98)"
+              },
+              {
+                "value": "Item 81",
+                "text": "Iraq (+964)"
+              },
+              {
+                "value": "Item 82",
+                "text": "Ireland (+353)"
+              },
+              {
+                "value": "Item 83",
+                "text": "Israel (+972)"
+              },
+              {
+                "value": "Item 84",
+                "text": "Italy (+39)"
+              },
+              {
+                "value": "Item 85",
+                "text": "Jamaica (+1-876)"
+              },
+              {
+                "value": "Item 86",
+                "text": "Japan (+81)"
+              },
+              {
+                "value": "Item 87",
+                "text": "Jordan (+962)"
+              },
+              {
+                "value": "Item 88",
+                "text": "Kazakhstan (+7)"
+              },
+              {
+                "value": "Item 89",
+                "text": "Kenya (+254)"
+              },
+              {
+                "value": "Item 90",
+                "text": "Kiribati (+686)"
+              },
+              {
+                "value": "Item 91",
+                "text": "Korea, North (+850)"
+              },
+              {
+                "value": "Item 92",
+                "text": "Korea, South (+82)"
+              },
+              {
+                "value": "Item 93",
+                "text": "Kosovo (+383)"
+              },
+              {
+                "value": "Item 94",
+                "text": "Kuwait (+965)"
+              },
+              {
+                "value": "Item 95",
+                "text": "Kyrgyzstan (+996)"
+              },
+              {
+                "value": "Item 96",
+                "text": "Laos (+856)"
+              },
+              {
+                "value": "Item 97",
+                "text": "Latvia (+371)"
+              },
+              {
+                "value": "Item 98",
+                "text": "Lebanon (+961)"
+              },
+              {
+                "value": "Item 99",
+                "text": "Lesotho (+266)"
+              },
+              {
+                "value": "Item 100",
+                "text": "Liberia (+231)"
+              },
+              {
+                "value": "Item 101",
+                "text": "Libya (+218)"
+              },
+              {
+                "value": "Item 102",
+                "text": "Liechtenstein (+423)"
+              },
+              {
+                "value": "Item 103",
+                "text": "Lithuania (+370)"
+              },
+              {
+                "value": "Item 104",
+                "text": "Luxembourg (+352)"
+              },
+              {
+                "value": "Item 105",
+                "text": "Madagascar (+261)"
+              },
+              {
+                "value": "Item 106",
+                "text": "Malawi (+265)"
+              },
+              {
+                "value": "Item 107",
+                "text": "Malaysia (+60)"
+              },
+              {
+                "value": "Item 108",
+                "text": "Maldives (+960)"
+              },
+              {
+                "value": "Item 109",
+                "text": "Mali (+223)"
+              },
+              {
+                "value": "Item 110",
+                "text": "Malta (+356)"
+              },
+              {
+                "value": "Item 111",
+                "text": "Marshall Islands (+692)"
+              },
+              {
+                "value": "Item 112",
+                "text": "Mauritania (+222)"
+              },
+              {
+                "value": "Item 113",
+                "text": "Mauritius (+230)"
+              },
+              {
+                "value": "Item 114",
+                "text": "Mexico (+52)"
+              },
+              {
+                "value": "Item 115",
+                "text": "Micronesia (+691)"
+              },
+              {
+                "value": "Item 116",
+                "text": "Moldova (+373)"
+              },
+              {
+                "value": "Item 117",
+                "text": "Monaco (+377)"
+              },
+              {
+                "value": "Item 118",
+                "text": "Mongolia (+976)"
+              },
+              {
+                "value": "Item 119",
+                "text": "Montenegro (+382)"
+              },
+              {
+                "value": "Item 120",
+                "text": "Morocco (+212)"
+              },
+              {
+                "value": "Item 121",
+                "text": "Mozambique (+258)"
+              },
+              {
+                "value": "Item 122",
+                "text": "Myanmar (Burma) (+95)"
+              },
+              {
+                "value": "Item 123",
+                "text": "Namibia (+264)"
+              },
+              {
+                "value": "Item 124",
+                "text": "Nauru (+674)"
+              },
+              {
+                "value": "Item 125",
+                "text": "Nepal (+977)"
+              },
+              {
+                "value": "Item 126",
+                "text": "Netherlands (+31)"
+              },
+              {
+                "value": "Item 127",
+                "text": "New Zealand (+64)"
+              },
+              {
+                "value": "Item 128",
+                "text": "Nicaragua (+505)"
+              },
+              {
+                "value": "Item 129",
+                "text": "Niger (+227)"
+              },
+              {
+                "value": "Item 130",
+                "text": "Nigeria (+234)"
+              },
+              {
+                "value": "Item 131",
+                "text": "North Macedonia (+389)"
+              },
+              {
+                "value": "Item 132",
+                "text": "Norway (+47)"
+              },
+              {
+                "value": "Item 133",
+                "text": "Oman (+968)"
+              },
+              {
+                "value": "Item 134",
+                "text": "Pakistan (+92)"
+              },
+              {
+                "value": "Item 135",
+                "text": "Palau (+680)"
+              },
+              {
+                "value": "Item 136",
+                "text": "Panama (+507)"
+              },
+              {
+                "value": "Item 137",
+                "text": "Papua New Guinea (+675)"
+              },
+              {
+                "value": "Item 138",
+                "text": "Paraguay (+595)"
+              },
+              {
+                "value": "Item 139",
+                "text": "Peru (+51)"
+              },
+              {
+                "value": "Item 140",
+                "text": "Philippines (+63)"
+              },
+              {
+                "value": "Item 141",
+                "text": "Poland (+48)"
+              },
+              {
+                "value": "Item 142",
+                "text": "Portugal (+351)"
+              },
+              {
+                "value": "Item 143",
+                "text": "Qatar (+974)"
+              },
+              {
+                "value": "Item 144",
+                "text": "Romania (+40)"
+              },
+              {
+                "value": "Item 145",
+                "text": "Russia (+7)"
+              },
+              {
+                "value": "Item 146",
+                "text": "Rwanda (+250)"
+              },
+              {
+                "value": "Item 147",
+                "text": "Saint Kitts and Nevis (+1-869)"
+              },
+              {
+                "value": "Item 148",
+                "text": "Saint Lucia (+1-758)"
+              },
+              {
+                "value": "Item 149",
+                "text": "Saint Vincent and the Grenadines (+1-784)"
+              },
+              {
+                "value": "Item 150",
+                "text": "Samoa (+685)"
+              },
+              {
+                "value": "Item 151",
+                "text": "San Marino (+378)"
+              },
+              {
+                "value": "Item 152",
+                "text": "Sao Tome and Principe (+239)"
+              },
+              {
+                "value": "Item 153",
+                "text": "Senegal (+221)"
+              },
+              {
+                "value": "Item 154",
+                "text": "Serbia (+381)"
+              },
+              {
+                "value": "Item 155",
+                "text": "Seychelles (+248)"
+              },
+              {
+                "value": "Item 156",
+                "text": "Sierra Leone (+232)"
+              },
+              {
+                "value": "Item 157",
+                "text": "Singapore (+65)"
+              },
+              {
+                "value": "Item 158",
+                "text": "Slovakia (+421)"
+              },
+              {
+                "value": "Item 159",
+                "text": "Slovenia (+386)"
+              },
+              {
+                "value": "Item 160",
+                "text": "Solomon Islands (+677)"
+              },
+              {
+                "value": "Item 161",
+                "text": "Somalia (+252)"
+              },
+              {
+                "value": "Item 162",
+                "text": "South Africa (+27)"
+              },
+              {
+                "value": "Item 163",
+                "text": "South Sudan (+211)"
+              },
+              {
+                "value": "Item 164",
+                "text": "Spain (+34)"
+              },
+              {
+                "value": "Item 165",
+                "text": "Sri Lanka (+94)"
+              },
+              {
+                "value": "Item 166",
+                "text": "Sudan (+249)"
+              },
+              {
+                "value": "Item 167",
+                "text": "Suriname (+597)"
+              },
+              {
+                "value": "Item 168",
+                "text": "Sweden (+46)"
+              },
+              {
+                "value": "Item 169",
+                "text": "Switzerland (+41)"
+              },
+              {
+                "value": "Item 170",
+                "text": "Syria (+963)"
+              },
+              {
+                "value": "Item 171",
+                "text": "Taiwan (+886)"
+              },
+              {
+                "value": "Item 172",
+                "text": "Tajikistan (+992)"
+              },
+              {
+                "value": "Item 173",
+                "text": "Tanzania (+255)"
+              },
+              {
+                "value": "Item 174",
+                "text": "Thailand (+66)"
+              },
+              {
+                "value": "Item 175",
+                "text": "Timor-Leste (+670)"
+              },
+              {
+                "value": "Item 176",
+                "text": "Togo (+228)"
+              },
+              {
+                "value": "Item 177",
+                "text": "Tonga (+676)"
+              },
+              {
+                "value": "Item 178",
+                "text": "Trinidad and Tobago (+1-868)"
+              },
+              {
+                "value": "Item 179",
+                "text": "Tunisia (+216)"
+              },
+              {
+                "value": "Item 180",
+                "text": "Turkey (+90)"
+              },
+              {
+                "value": "Item 181",
+                "text": "Turkmenistan (+993)"
+              },
+              {
+                "value": "Item 182",
+                "text": "Tuvalu (+688)"
+              },
+              {
+                "value": "Item 183",
+                "text": "Uganda (+256)"
+              },
+              {
+                "value": "Item 184",
+                "text": "Ukraine (+380)"
+              },
+              {
+                "value": "Item 185",
+                "text": "United Arab Emirates (+971)"
+              },
+              {
+                "value": "Item 186",
+                "text": "Uruguay (+598)"
+              },
+              {
+                "value": "Item 187",
+                "text": "Uzbekistan (+998)"
+              },
+              {
+                "value": "Item 188",
+                "text": "Vanuatu (+678)"
+              },
+              {
+                "value": "Item 189",
+                "text": "Vatican City (+379)"
+              },
+              {
+                "value": "Item 190",
+                "text": "Venezuela (+58)"
+              },
+              {
+                "value": "Item 191",
+                "text": "Vietnam (+84)"
+              },
+              {
+                "value": "Item 192",
+                "text": "Yemen (+967)"
+              },
+              {
+                "value": "Item 193",
+                "text": "Zambia (+260)"
+              },
+              {
+                "value": "Item 194",
+                "text": "Zimbabwe (+263)"
+              }
+            ],
+            "choicesByUrl": {
+              "url": "https://restcountries.eu/rest/v2/all "
+            },
+            "displayColumn": {
+              "shortTitle": "Country Code",
+              "columnName": "Country Code",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "text"
+            }
+          },
+          {
+            "type": "text",
+            "name": "question2",
+            "indent": 1,
+            "title": "Mobile number:",
+            "isRequired": true,
+            "readOnly": true,
+            "validators": [
+              {
+                "type": "expression"
+              }
+            ],
+            "description": "To ensure you receive your badge, please provide a mobile number unique to you.",
+            "displayColumn": {
+              "shortTitle": "Mobile number:",
+              "columnName": "question2",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "text"
+            }
+          },
+          {
+            "type": "text",
+            "name": "question3",
+            "title": "Official Email id:",
+            "isRequired": false,
+            "readOnly": true,
+            "inputType": "email",
+            "displayColumn": {
+              "shortTitle": "Email id",
+              "columnName": "question3",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "text"
+            }
+          },
+          {
+            "type": "text",
+            "name": "question4",
+            "title": "Website",
+            "isRequired": false,
+            "inputType": "url",
+            "validators": [
+              {
+                "type": "regex",
+                "text": "Please enter a valid URL",
+                "regex": "^(https?://)?([\\w.-]+)\\.([a-zA-Z]{2,6})([/\\w .-]*)*/?$"
+              }
+            ],
+            "displayColumn": {
+              "shortTitle": "Website",
+              "columnName": "question4",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "website"
+            }
+          },
+          {
+            "type": "paneldynamic",
+            "name": "question12",
+            "title": "Mention your company's annual budget for the following (in INR):",
+            "isRequired": true,
+            "renderMode": "list",
+            "allowAddPanel": false,
+            "allowRemovePanel": false,
+            "panelCount": 1,
+            "templateElements": [
+              {
+                "type": "text",
+                "name": "text1",
+                "title": "Business Travel",
+                "inputType": "number",
+                "min": 0
+              },
+              {
+                "type": "text",
+                "name": "text2",
+                "title": "Meetings & Conventions",
+                "inputType": "number",
+                "min": 0,
+                "startWithNewLine": false
+              },
+              {
+                "type": "text",
+                "name": "text3",
+                "title": "Incentive Travel",
+                "inputType": "number",
+                "min": 0,
+                "startWithNewLine": true
+              },
+              {
+                "type": "text",
+                "name": "text4",
+                "title": "Other Events",
+                "inputType": "number",
+                "min": 0,
+                "startWithNewLine": false
+              }
+            ],
+            "colCount": 2,
+            "displayColumn": {
+              "shortTitle": "Annual Budget",
+              "columnName": "question12",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "table"
+            }
+          },
+          {
+            "type": "radiogroup",
+            "name": "decision_level",
+            "title": "What is your decision making level in purchasing business travel requirements?",
+            "isRequired": true,
+            "choices": [
+              {
+                "value": "Item 1",
+                "text": "Final Decision"
+              },
+              {
+                "value": "Item 2",
+                "text": "Research & Recommend"
+              },
+              {
+                "value": "Item 3",
+                "text": "Plan/Organise"
+              },
+              {
+                "value": "Item 4",
+                "text": "None"
+              }
+            ],
+            "showOtherItem": true,
+            "otherText": "Other (please specify)",
+            "colCount": 2,
+            "displayColumn": {
+              "shortTitle": "Decision Making Level",
+              "columnName": "decision_level",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "text"
+            }
+          },
+          {
+            "type": "radiogroup",
+            "name": "position",
+            "title": "How would you describe your position within the company?",
+            "isRequired": true,
+            "choices": [
+              {
+                "value": "Item 1",
+                "text": "MD/CEO/Chairman/President"
+              },
+              {
+                "value": "Item 2",
+                "text": "Owner/Partner/Associate"
+              },
+              {
+                "value": "Item 3",
+                "text": "Senior Management"
+              },
+              {
+                "value": "Item 4",
+                "text": "Middle Management"
+              },
+              {
+                "value": "Item 5",
+                "text": "Junior Management"
+              }
+            ],
+            "colCount": 3,
+            "displayColumn": {
+              "shortTitle": "Position in Company",
+              "columnName": "position",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "text"
+            }
+          },
+          {
+            "type": "text",
+            "name": "employee_count",
+            "title": "How many employees does your company have?",
+            "isRequired": true,
+            "inputType": "number",
+            "min": 1,
+            "max": 100000,
+            "validators": [
+              {
+                "type": "numeric",
+                "text": "Value must be between 1 and 100,000",
+                "minValue": 1,
+                "maxValue": 100000
+              }
+            ],
+            "displayColumn": {
+              "shortTitle": "Employee Count",
+              "columnName": "employee_count",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "text"
+            }
+          },
+          {
+            "type": "radiogroup",
+            "name": "hosted_buyer_otm",
+            "title": "Have you ever been a Hosted Buyer at OTM in the past?",
+            "isRequired": true,
+            "choices": [
+              {
+                "value": "Item 2",
+                "text": "No"
+              }
+            ],
+            "showOtherItem": true,
+            "otherText": "Yes",
+            "colCount": 2,
+            "displayColumn": {
+              "shortTitle": "Hosted Buyer at OTM",
+              "columnName": "hosted_buyer_otm",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "text"
+            },
+            "otherPlaceholder": "If Yes, please tell us which year"
+          },
+          {
+            "type": "radiogroup",
+            "name": "attending_reason",
+            "title": "What is your main reason for attending OTM 2026?",
+            "isRequired": true,
+            "choices": [
+              {
+                "value": "Item 1",
+                "text": "Gather Information"
+              },
+              {
+                "value": "Item 2",
+                "text": "Sell"
+              },
+              {
+                "value": "Item 3",
+                "text": "Buy"
+              }
+            ],
+            "colCount": 3,
+            "displayColumn": {
+              "shortTitle": "Main Reason for Attending",
+              "columnName": "attending_reason",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "text"
+            }
+          },
+          {
+            "type": "file",
+            "name": "visiting_card",
+            "title": "Please upload your Business Card",
+            "isRequired": true,
+            "maxSize": 2097152,
+            "waitForUpload": true,
+            "acceptedTypes": "pdf,doc,docx,png,jpg,jpeg,gif",
+            "description": "PDF, DOC, DOCX, PNG, JPG, JPEG, GIF file types only.",
+            "displayColumn": {
+              "shortTitle": "Visiting Card Upload",
+              "columnName": "visiting_card",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "file"
+            }
+          },
+          {
+            "type": "paneldynamic",
+            "name": "question11",
+            "title": "Would you like to recommend or nominate anyone else for the same offer? If yes, please fill the fields below:",
+            "isRequired": false,
+            "renderMode": "list",
+            "allowAddPanel": false,
+            "allowRemovePanel": false,
+            "panelCount": 1,
+            "templateElements": [
+              {
+                "type": "text",
+                "name": "text1",
+                "title": "Name 1"
+              },
+              {
+                "type": "text",
+                "name": "text2",
+                "title": "Designation",
+                "startWithNewLine": false
+              },
+              {
+                "type": "text",
+                "name": "text3",
+                "title": "Organisation",
+                "startWithNewLine": false
+              },
+              {
+                "type": "text",
+                "name": "text4",
+                "title": "Email",
+                "inputType": "email",
+                "startWithNewLine": true
+              },
+              {
+                "type": "text",
+                "name": "text5",
+                "title": "Mobile",
+                "inputType": "tel",
+                "startWithNewLine": false
+              },
+              {
+                "type": "text",
+                "name": "text6",
+                "title": "City",
+                "startWithNewLine": false
+              },
+              {
+                "type": "text",
+                "name": "text7",
+                "title": "Name 2"
+              },
+              {
+                "type": "text",
+                "name": "text8",
+                "title": "Designation",
+                "startWithNewLine": false
+              },
+              {
+                "type": "text",
+                "name": "text9",
+                "title": "Organisation",
+                "startWithNewLine": false
+              },
+              {
+                "type": "text",
+                "name": "text10",
+                "title": "Email",
+                "inputType": "email",
+                "startWithNewLine": true
+              },
+              {
+                "type": "text",
+                "name": "text11",
+                "title": "Mobile",
+                "inputType": "tel",
+                "startWithNewLine": false
+              },
+              {
+                "type": "text",
+                "name": "text12",
+                "title": "City",
+                "startWithNewLine": false
+              }
+            ],
+            "displayColumn": {
+              "shortTitle": "Recommendation Details",
+              "columnName": "question11",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "table"
+            }
+          },
+          {
+            "type": "html",
+            "name": "terms_conditions",
+            "title": "Terms and Conditions",
+            "html": "<table style=\"width:100%; border-collapse:collapse;\">\n  <tr>\n    <td colspan=\"2\" style=\"padding:6px 0 12px 0;\">\n      <u style=\"font-weight:700; font-size:18px;\">OTM 2026 – Corporate Hosted Buyer Programme</u>\n    </td>\n  </tr>\n\n  <tr>\n    <td style=\"width:40px; vertical-align:top; text-align:center; padding-top:4px;\">\n      <div style=\"font-weight:700; font-size:18px;\">1</div>\n    </td>\n    <td style=\"vertical-align:top; padding:0 0 12px 8px;\">\n      <div style=\"font-weight:700; font-size:18px; text-decoration:underline;\">Meetings & Participation</div>\n      <ul style=\"margin:8px 0 0 20px; padding:0;\">\n        <li>Each Corporate Hosted Buyer is expected to maximise their time at OTM 2026 by conducting as many meetings with exhibiting sellers as possible.</li>\n        <li>A minimum of 20 business meetings per day and attendance at one knowledge session per day on the show floor are mandatory.</li>\n        <li><i>Please note: not completing the required number of business meetings may affect your eligibility as a Corporate Hosted Buyer in future editions.</i></li>\n      </ul>\n    </td>\n  </tr>\n\n  <tr>\n    <td style=\"width:40px; vertical-align:top; text-align:center; padding-top:4px;\">\n      <div style=\"font-weight:700; font-size:18px;\">2</div>\n    </td>\n    <td style=\"vertical-align:top; padding:0 0 12px 8px;\">\n      <div style=\"font-weight:700; font-size:18px; text-decoration:underline;\">Package Highlights & Inclusions</div>\n      <div style=\"margin:6px 0;\">This OTM Corporate Hosted Buyer offer is reserved for industry leaders based outside Mumbai.</div>\n\n      <div style=\"font-weight:700; font-size:16px;\">Corporate Hosted Buyer Package</div>\n      <ul style=\"margin:8px 0 0 20px; padding:0;\">\n        <li>Complimentary 2-night / 3-day stay at Aurika, Mumbai (twin-sharing basis), including MAPAI meals.</li>\n        <li>Single room supplement: INR 5,000 per night.</li>\n        <li>VIP benefits including access to networking events, knowledge sessions, and other exclusive experiences.</li>\n        <li>Complimentary lunch and refreshments at the venue.</li>\n        <li>Access to the online meeting diary to pre-schedule business meetings with exhibitors.</li>\n      </ul>\n    </td>\n  </tr>\n\n  <tr>\n    <td style=\"width:40px; vertical-align:top; text-align:center; padding-top:4px;\">\n      <div style=\"font-weight:700; font-size:18px;\">3</div>\n    </td>\n    <td style=\"vertical-align:top; padding:0 0 12px 8px;\">\n      <div style=\"font-weight:700; font-size:18px; text-decoration:underline;\">Eligibility & Scope</div>\n      <ul style=\"margin:8px 0 0 20px; padding:0;\">\n        <li>OTM reserves the right to accept or decline applications without obligation to provide reasons.</li>\n      </ul>\n    </td>\n  </tr>\n\n  <tr>\n    <td style=\"width:40px; vertical-align:top; text-align:center; padding-top:4px;\">\n      <div style=\"font-weight:700; font-size:18px;\">4</div>\n    </td>\n    <td style=\"vertical-align:top; padding:0 0 12px 8px;\">\n      <div style=\"font-weight:700; font-size:18px; text-decoration:underline;\">Programme Compliance</div>\n      <ul style=\"margin:8px 0 0 20px; padding:0;\">\n        <li>OTM reserves the right to cancel participation at any stage, including after acceptance, if it becomes evident that the Corporate Hosted Buyer may not meet the programme’s obligations or commitments.</li>\n        <li>Corporate Hosted Buyers are strictly prohibited from promoting or selling their own products or services during the event. Any such activity may result in the forfeiture of Hosted Buyer privileges.</li>\n      </ul>\n    </td>\n  </tr>\n\n  <tr>\n    <td style=\"width:40px; vertical-align:top; text-align:center; padding-top:4px;\">\n      <div style=\"font-weight:700; font-size:18px;\">5</div>\n    </td>\n    <td style=\"vertical-align:top; padding:0 0 12px 8px;\">\n      <div style=\"font-weight:700; font-size:18px; text-decoration:underline;\">General Conditions</div>\n      <ul style=\"margin:8px 0 0 20px; padding:0;\">\n        <li>Dress Code: Business Formals are mandatory for all attendees.</li>\n        <li>By participating, Corporate Hosted Buyers grant OTM the right to use their company logo in marketing and promotional collateral.</li>\n      </ul>\n    </td>\n  </tr>\n</table>",
+            "displayColumn": {
+              "shortTitle": "Terms & Conditions",
+              "columnName": "terms_conditions",
+              "enabled": false,
+              "sortable": false,
+              "isGroup": false,
+              "type": "text"
+            }
+          },
+          {
+            "is_custom": true,
+            "visible": false,
+            "isRequired": false,
+            "displayColumn": {
+              "shortTitle": "Offer Details",
+              "columnName": "offer_details",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "dropdown"
+            },
+            "name": "offer_details",
+            "title": "Offer Details",
+            "type": "dropdown",
+            "choices": [
+              {
+                "0": {
+                  "text": "Item 1",
+                  "value": "Hotel"
+                },
+                "1": {
+                  "text": "Item 2",
+                  "value": "Hotel + Stay"
+                },
+                "2": {
+                  "text": "Item 3",
+                  "value": "FlyFree"
+                }
+              }
+            ]
+          },
+          {
+            "is_custom": true,
+            "visible": false,
+            "isRequired": false,
+            "displayColumn": {
+              "shortTitle": "HB Type",
+              "columnName": "hb_type",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "dropdown"
+            },
+            "name": "hb_type",
+            "title": "HB Type",
+            "type": "dropdown",
+            "choices": [
+              {
+                "0": {
+                  "text": "Item 1",
+                  "value": "MICE"
+                },
+                "1": {
+                  "text": "Item 2",
+                  "value": "WP"
+                },
+                "2": {
+                  "text": "Item 3",
+                  "value": "TA"
+                },
+                "3": {
+                  "text": "Item 4",
+                  "value": "VIP TA"
+                },
+                "4": {
+                  "text": "Item 5",
+                  "value": "NA"
+                }
+              }
+            ]
+          },
+          {
+            "is_custom": true,
+            "visible": false,
+            "isRequired": false,
+            "displayColumn": {
+              "shortTitle": "Qualify By Team",
+              "columnName": "qualify_by_team",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "dropdown"
+            },
+            "name": "qualify_by_team",
+            "title": "Qualify By Team",
+            "type": "dropdown",
+            "choices": [
+              {
+                "0": {
+                  "text": "Item 1",
+                  "value": "Yes"
+                },
+                "1": {
+                  "text": "Item 2",
+                  "value": "No"
+                }
+              }
+            ]
+          },
+          {
+            "is_custom": true,
+            "visible": false,
+            "isRequired": false,
+            "displayColumn": {
+              "shortTitle": "Qualification Remark",
+              "columnName": "qualification_remark",
+              "enabled": true,
+              "sortable": false,
+              "isGroup": false,
+              "type": "textInputArea"
+            },
+            "name": "qualification_remark",
+            "title": "Qualification Remark",
+            "type": "textInputArea"
+          },
+          {
+            "type": "multipletext",
+            "name": "utm",
+            "visible": false,
+            "title": "UTM link",
+            "items": [
+              {
+                "name": "utm_source",
+                "title": "Source"
+              },
+              {
+                "name": "utm_medium",
+                "title": "Medium"
+              },
+              {
+                "name": "r",
+                "title": "form_name"
+              }
+            ],
+            "displayColumn": {
+              "shortTitle": "UTM link",
+              "columnName": "utm",
+              "enabled": false,
+              "sortable": false,
+              "isGroup": false,
+              "type": "table"
+            }
+          }
+        ]
+      }
+    ],
+    "completeText": "Submit",
+    "questionErrorLocation": "bottom",
+    "widthMode": "static",
+    "width": "1200px",
+    "checkErrorsMode": "onValueChanging",
+    "showPreviewBeforeComplete": true
+  },
+  "emailTemplate": {
+    "Pending": {
+      "subject": "Registration Received - {{eventCode}}",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n</head>\n<body style=\"margin:0; padding:20px; background-color:#f4f4f4; font-family:Arial, sans-serif; color:#333;\">\n  <div style=\"max-width:600px; margin:0 auto; background-color:#ffffff; padding:30px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1);\">\n\n    <!-- Logo -->\n    <div style=\"text-align: center; margin-bottom: 20px;\">\n      <img src=\"https://otm-fairfest-1.s3.ap-south-1.amazonaws.com/logos/TTF_2026_otm.jpg\"\n           style=\"max-width: 100%; height: auto; border-radius: 6px;\" />\n    </div>\n\n    <!-- Greeting -->\n    <p>Dear {{name}},</p>\n\n    <!-- Email Body -->\n    <div>\n\n      <p>Thank you for your interest in <strong>{{eventCode}}</strong>!</p>\n\n      <p>We’ve received your <strong>{{formTitle}}</strong> request, and it is <strong>currently under review</strong>.</p>\n\n      <p>This verification step helps ensure meaningful interactions between our exhibitors and verified buyers, maximising value for all participants.</p>\n\n      <p>\n        In the meantime, if your intent is to promote a brand or destination at the event, we encourage you to consider renting a booth. To explore this opportunity, please contact our sales team at \n        <a href=\"mailto:contact@fairfest.in\" style=\"color:#007BFF;\">contact@fairfest.in</a>.\n      </p>\n\n      <p>Once your registration is approved, all event-related information will be shared with you via email and WhatsApp.</p>\n\n      <p>\n        If you have any questions or require assistance, please do not hesitate to reach out to us at \n        <a href=\"mailto:contact@fairfest.in\" style=\"color:#007BFF;\">contact@fairfest.in</a>.\n      </p>\n    </div>\n\n    <!-- Footer -->\n    <div>\n      Warm regards,<br />\n      Team {{eventCode}}\n    </div>\n\n  </div>\n</body>\n</html>",
+      "allow_send": true
+    },
+    "Accepted": {
+      "subject": "Registration Confirmed – Welcome to {{eventCode}}",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"/>\n  <title>Registration Confirmation</title>\n</head>\n<body style=\"margin: 0; padding: 20px; background-color: #f9f9f9; font-family: Arial, sans-serif; color: #333; line-height: 1.6;\">\n\n  <div style=\"max-width: 600px; margin: 0 auto; background: #ffffff; padding: 30px; border-radius: 8px;\">\n\n    <!-- Logo -->\n    <div style=\"text-align: center; margin-bottom: 20px;\">\n      <img src=\"https://otm-fairfest-1.s3.ap-south-1.amazonaws.com/logos/TTF_2026_otm.jpg\"\n           style=\"max-width: 100%; height: auto; border-radius: 6px;\" />\n    </div>\n\n    <!-- Greeting -->\n    <p>Dear {{name}},</p>\n\n    <!-- Body -->\n    <p>Thank you for registering for <strong>{{eventCode}}</strong>!</p>\n\n    <p>We are delighted to inform you that your registration is confirmed. Your badge will be sent to you via email and WhatsApp around two weeks before the event.</p>\n\n    <p>To make the most of your visit, we recommend downloading <strong>Snapcard</strong> – your smart companion for the event.</p>\n\n    <p><strong>With Snapcard, you can:</strong></p>\n\n    <ul style=\"padding-left: 20px; margin: 0;\">\n      <p style=\"margin: 0;\">&#9989; Browse the full list of exhibitors</p>\n      <p style=\"margin: 0;\">&#9989; Pre-schedule and manage meetings</p>\n      <p style=\"margin: 0;\">&#9989; Get personalized Exhibitor matchmaking suggestions</p>\n      <p style=\"margin: 0;\">&#9989; View the event agenda in real-time</p>\n      <p style=\"margin: 0;\">&#9989; Share and collect digital business cards seamlessly</p>\n    </ul>\n\n    <!-- Button Row -->\n    <div style=\"text-align: center; margin: 30px 0;\">\n      <a href=\"https://onelink.to/76qpk3\" target=\"_blank\"\n         style=\"display: inline-block; background-color: #007BFF; color: #ffffff; text-decoration: none;\n                padding: 14px 24px; border-radius: 6px; font-size: 16px; font-weight: bold;\">\n        Download Now\n      </a>\n    </div>\n\n    <p>Download the app and log in with your registered email to unlock your personalized event experience.</p>\n\n    <p>If you have any questions, feel free to contact us at \n      <a href=\"mailto:contact@fairfest.in\" style=\"color: #007BFF;\">contact@fairfest.in</a>.\n    </p>\n\n    <p>We look forward to welcoming you at <strong>{{eventCode}}</strong> for an engaging and rewarding experience!</p>\n\n    <!-- Footer -->\n    <p style=\"margin-top: 30px;\">Warm regards,<br/>\n      Team {{eventCode}}</p>\n\n  </div>\n</body>\n</html>",
+      "allow_send": true
+    },
+    "Rejected": {
+      "subject": "Important Update: Your {{eventCode}} Registration",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n</head>\n<body style=\"margin:0; padding:20px; background-color:#f9f9f9; font-family:Arial, sans-serif; color:#000000; line-height:1.6;\">\n\n  <div style=\"max-width:600px; margin:0 auto; background-color:#ffffff; padding:30px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.05);\">\n\n    <!-- Logo -->\n    <div style=\"text-align: center; margin-bottom: 20px;\">\n      <img src=\"https://otm-fairfest-1.s3.ap-south-1.amazonaws.com/logos/TTF_2026_otm.jpg\"\n           style=\"max-width: 100%; height: auto; border-radius: 6px;\" />\n    </div>\n\n    <!-- Body -->\n    <p>Dear {{name}},</p>\n\n    <p>Thank you for filling out the <strong>{{eventCode}} - {{formTitle}}</strong>.</p>\n\n    <p>After carefully reviewing the information you provided, our team was unable to verify your qualifications as a buyer at the event. \n    This policy is in place to ensure that our sponsors and exhibitors can maximize their time and opportunities at the event by engaging directly with qualified buyers, thereby enhancing the value and effectiveness of their participation.</p>\n\n    <p>If you intend to engage in promoting your brand or destination at {{eventCode}}, we strongly encourage you to consider renting a booth. Please write to \n      <a href=\"mailto:contact@fairfest.in\" style=\"color:#007BFF;\">contact@fairfest.in</a> to connect with our sales team to explore this option.\n    </p>\n\n    <p>If you believe there may have been an error by the registration team, please do not hesitate to notify us immediately, and we will gladly review your case.</p>\n\n    <p>Kindly be informed that past participation at our events does not automatically guarantee entry to future events.</p>\n\n    <p>Again, we sincerely thank you for your cooperation and appreciate your understanding.</p>\n\n    <p><strong>Note:</strong> If you have paid a registration fee or opted for a buffet meal, the amount will be refunded to your account within 14 working days.</p>\n\n    <!-- Footer -->\n    <p style=\"margin-top:30px;\">\n      Sincerely,<br />\n      Client Services Team<br />\n      Fairfest Media Limited<br />\n      +91 22 4555 8555<br />\n      <a href=\"mailto:contact@fairfest.in\" style=\"color:#007BFF;\">contact@fairfest.in</a>\n    </p>\n\n  </div>\n</body>\n</html>",
+      "allow_send": true
+    }
+  },
+  "whatsappTemplate": {
+    "Pending": {
+      "template_id": "HXe6f502bfecf54a0a9c5e98eff7efef36",
+      "allow_send": true
+    },
+    "Accepted": {
+      "template_id": "HXe6527f1fd5eb6fb6756a05d8ed7b5d6c",
+      "allow_send": true
+    },
+    "Rejected": {
+      "template_id": "HXbaa201f904efe110199eb73db4abaf1c",
+      "allow_send": true
+    }
+  },
+  "is_active": true,
+  "extraData": {
+    "is_qr": false,
+    "color": "#FF0000",
+    "formTitle": "Hosted Buyer Registration - Local Corporate Buyers ",
+    "formSubTitle": "Get Started!",
+    "attendee_type": "Hosted Buyer - Local Corporate",
+    "neoDoveSource": "SURV_OTM_CB26",
+    "whatsapp_image": "whatsapp_templates/otm_2026.jpg"
+  },
+  "createdAt": {
+    "$date": "2025-04-21T12:07:12.825Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-24T13:47:33.775Z"
+  },
+  "__v": 0,
+  "is_public": true
+}

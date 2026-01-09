@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTF Appreciation Certificate</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .certificate-container {
+            width: 800px;
+            height: 600px;
+            position: relative;
+            background: url('assets/Bg.jpg') center/cover no-repeat;
+        }
+
+        .certificate-content {
+            height: 100%;
+            position: relative;
+        }
+
+        .top-section {
+            position: absolute;
+            top: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+        }
+
+        .logo-image {
+            margin-top: 20px;
+            max-width: 250px;
+            height: auto;
+        }
+
+        .cert-text-image {
+            margin-top: 20px;
+            max-width: 400px;
+            height: auto;
+        }
+
+        .presented-text-image {
+            margin-top: 30px;
+            max-width: 350px;
+            height: auto;
+        }
+
+        .event-details {
+            margin-top: 30px;
+            text-align: center;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .event-details p {
+            font-size: 16px;
+            margin: 5px 0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .signature-section {
+            position: absolute;
+            bottom: 60px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+        }
+
+        .signature-image {
+            max-width: 120px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .signature-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .signature-title {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.4;
+            font-family: 'Arial', sans-serif;
+        }
+
+        @media (max-width: 900px) {
+            .certificate-container {
+                width: 100%;
+                max-width: 600px;
+                height: auto;
+                min-height: 500px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="certificate-container">
+        <div class="certificate-content">
+            <div class="top-section">
+                <img src="assets/Logo.png" alt="TTF Logo" class="logo-image">
+                <img src="assets/Appreciation Cert Text.png" alt="Appreciation Certificate Text" class="cert-text-image">
+                <img src="assets/Presented to text.png" alt="Presented to text" class="presented-text-image">
+            </div>
+
+            <div class="event-details">
+                <p>Participated in TTF Ahmedabad</p>
+                <p>Mahatma Mandir Convention & Exhibition Centre, Gandhinagar</p>
+                <p>31st July to 2nd August, 2025.</p>
+            </div>
+
+            <div class="signature-section">
+                <img src="assets/Signature.png" alt="Signature" class="signature-image">
+                <div class="signature-name">Sanjiv Agarwal</div>
+                <div class="signature-title">
+                    Chairman & CEO<br>
+                    Fairfest Media Ltd
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

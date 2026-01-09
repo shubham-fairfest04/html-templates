@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Urban News Digest</title>
+	<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+	<style type="text/css">@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap');
+		body {
+			font-family: "SF Pro Display", -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+			font-kerning: auto;
+			font-size: small;
+			line-height: 1.5;
+			unicode-bidi: isolate;
+			color: #333;
+			margin: 0;
+			padding: 0;
+			background-color: #f8f9fa;
+		}
+		div {
+			font-family: Lora, sans-serif;
+		}
+		a {
+			color: #005083 !important;
+			text-decoration: none !important;
+			font-weight: bold !important;
+		}
+		a:hover {
+			color: #003d65 !important;
+		}
+		.heading-link {
+			text-decoration: none !important;
+		}
+		.container {
+			max-width: 800px;
+			margin: 0 auto;
+			background: white;
+			box-shadow: 0 0 20px rgba(0,0,0,0.1);
+		}
+		.header {
+			background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+			color: white;
+			padding: 40px 30px;
+			text-align: center;
+		}
+		.tag {
+			background: rgba(255,255,255,0.2);
+			padding: 8px 16px;
+			border-radius: 20px;
+			font-size: 14px;
+			font-weight: 600;
+			display: inline-block;
+			margin-bottom: 20px;
+		}
+		.main-title {
+			font-size: 32px;
+			font-weight: 700;
+			margin: 0 0 20px 0;
+			line-height: 1.2;
+		}
+		.subtitle {
+			font-size: 18px;
+			opacity: 0.9;
+			margin: 0;
+			font-weight: 300;
+		}
+		.content {
+			padding: 40px 30px;
+		}
+		.section {
+			margin-bottom: 50px;
+		}
+		.section-title {
+			font-size: 24px;
+			font-weight: 700;
+			color: #2c3e50;
+			margin: 0 0 20px 0;
+			padding-bottom: 10px;
+			border-bottom: 3px solid #3498db;
+		}
+		.section-subtitle {
+			font-size: 20px;
+			font-weight: 600;
+			color: #34495e;
+			margin: 0 0 15px 0;
+		}
+		.article-image {
+			width: 100%;
+			height: 300px;
+			object-fit: cover;
+			border-radius: 8px;
+			margin: 20px 0;
+		}
+		.article-text {
+			font-size: 16px;
+			line-height: 1.7;
+			margin: 15px 0;
+		}
+		.news-list {
+			list-style: none;
+			padding: 0;
+		}
+		.news-list li {
+			padding: 12px 0;
+			border-bottom: 1px solid #ecf0f1;
+			font-size: 15px;
+			line-height: 1.5;
+		}
+		.news-list li:last-child {
+			border-bottom: none;
+		}
+		.news-list li strong {
+			color: #2c3e50;
+		}
+		.innovation-item {
+			background: #f8f9fa;
+			padding: 25px;
+			border-radius: 8px;
+			margin: 20px 0;
+			border-left: 4px solid #3498db;
+		}
+		.innovation-title {
+			font-size: 18px;
+			font-weight: 600;
+			color: #2c3e50;
+			margin: 0 0 10px 0;
+		}
+		.innovation-text {
+			font-size: 15px;
+			line-height: 1.6;
+			color: #555;
+			margin: 0;
+		}
+		.innovation-image {
+			width: 100%;
+			height: 200px;
+			object-fit: cover;
+			border-radius: 8px;
+			margin: 15px 0;
+		}
+		.footer {
+			background: #2c3e50;
+			color: white;
+			padding: 30px;
+			text-align: center;
+		}
+		.social-icons {
+			margin-top: 20px;
+		}
+		.social-icons a {
+			color: white;
+			margin: 0 10px;
+			font-size: 20px;
+			text-decoration: none;
+		}
+		.link:hover {
+			color: #333333 !important;
+			text-decoration: underline !important;
+		}
+		@media screen and (max-width: 768px) {
+			.container {
+				margin: 0;
+				box-shadow: none;
+			}
+			.header, .content, .footer {
+				padding: 20px;
+			}
+			.main-title {
+				font-size: 24px;
+			}
+			.section-title {
+				font-size: 20px;
+			}
+			table[width="670"] {
+				width: 100% !important;
+				max-width: 100% !important;
+			}
+			table[width="670"] table {
+				width: 100% !important;
+				max-width: 100% !important;
+			}
+			td[width="30"] {
+				width: 10px !important;
+				padding: 0 5px !important;
+			}
+			.left-right {
+				padding: 0 15px !important;
+			}
+			.left-right img {
+				max-width: 100% !important;
+				height: auto !important;
+			}
+		}
+	</style>
+</head>
+<body><!-- Preheader: hidden preview text for inboxes -->
+<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:#ffffff;opacity:0;">Urban News Digest: India&rsquo;s urban push, net-zero city plan, EV transition, and key policy updates.</div>
+
+<table align="center" bgcolor="#f2f2f2" border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td align="center" valign="top"><!--Table 1-->
+			<table cellpadding="0" cellspacing="0" style="min-width:100%" width="100%">
+				<tbody>
+					<tr>
+						<td>
+						<table align="center" bgcolor="#f2f2f2" border="0" cellpadding="0" cellspacing="0" width="100%">
+							<tbody>
+								<tr>
+									<td valign="top">
+									<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+										<tbody>
+											<tr>
+												<td style="max-width:670px" valign="middle">
+												<table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+													<tbody>
+														<tr>
+															<td align="center" style="padding: 5px 0;" width="670"><a href="https://municipalika.com/" rel="nofollow" target="_blank"><img alt="Urban News Digest" class="CToWUd" src="https://email.fairfestevents.com/uploads/1759927406.png" style="display: block; max-width: 100%; width: 100%; text-align: center; border-width: 0px; border-style: solid;" /></a></td>
+														</tr>
+													</tbody>
+												</table>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			<!--Table 2-->
+
+			<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="margin: 0 auto;" width="670">
+				<tbody>
+					<tr>
+						<td valign="top">
+						<table align="center" bgcolor="#f2f2f2" border="0" cellpadding="0" cellspacing="0" style="margin: 0 auto;" width="670">
+							<tbody>
+								<tr>
+									<td>
+									<table cellpadding="0" cellspacing="0" style="min-width:100%" width="100%">
+										<tbody>
+											<tr>
+												<td style="text-align: center;"><span style="font-size:14px;">4th&nbsp;December 2025</span></td>
+											</tr>
+										</tbody>
+									</table>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			<!--Table 3-->
+
+			<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+				<tbody>
+					<tr>
+						<td valign="top">
+						<table align="center" bgcolor="#f2f2f2" border="0" cellpadding="0" cellspacing="0" width="670">
+							<tbody>
+								<tr>
+									<td>
+									<table cellpadding="0" cellspacing="0" style="min-width:100%" width="100%">
+										<tbody>
+											<tr>
+												<td>
+												<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+													<tbody>
+														<tr>
+															<td valign="top"><!-- <hr style="color:#D3D3D3;background-color:#D3D3D3;width:90%;margin-top:10px;" /> -->
+															<table border="0" cellpadding="0" cellspacing="0" width="670">
+																<tbody>
+																	<tr>
+																	</tr>
+																	<tr>
+																		<td height="30">
+																		<table cellpadding="0" cellspacing="0" style="min-width:100%" width="100%">
+																			<tbody>
+																				<tr>
+																					<td>
+																					<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+																						<tbody>
+																							<tr>
+																								<td width="30">&nbsp;</td>
+																								<td>
+																								<h1 style="font-size: 15px; color: rgb(18, 18, 18); font-weight: 350; text-align: left;"><span style="color:#1172B5;"><span style="font-size:16px;"><strong>Dear Readers!</strong></span></span><br />
+																								<span style="font-size:16px;">Welcome to this week&#39;s UND newsletter, your 5-minute read for the latest urban industry news.</span></h1>
+
+																								<p style="font-size:17px;color:#121212;font-weight:350; text-align:left; margin: 0;"><span style="color:#1172B5;"><span style="font-size:16px;"><strong>In today&#39;s edition:</strong></span></span></p>
+
+																								<p style="font-size:17px;color:#121212;font-weight:350; text-align:left; margin: 5px 0 16px 0;">From major metro expansions&nbsp;and electric-first mobility plans to smart water systems, new greenfield townships, climate research and cyber-secure urban tech :This edition highlights how Indian cities are upgrading infrastructure, strengthening civic systems and adopting next-generation solutions shaping the future of urban life.</p>
+																								<!-- <p style="font-size:17px;color:#121212;font-weight:350; text-align:left; color:#e3120b;"><strong>Also in today's edition:</strong></p>
+
+																								<table>
+																									<tbody>
+																										<tr>
+																											<td><b> </b><b>🏙️</b></td>
+																											<td style="font-size:17px;color:#121212;font-weight:350; text-align:left">The Big Story: Rivers, Rains, and Responsibility</td>
+																										</tr>
+																										<tr>
+																											<td><b> 📰</b></td>
+																											<td style="font-size:17px;color:#121212;font-weight:350; text-align:left">In Case You Missed It: Urban Developments Roundup</td>
+																										</tr>
+																										<tr>
+																											<td><b>💡</b></td>
+																											<td style="font-size:17px;color:#121212;font-weight:350; text-align:left">Innovation Spotlight: Waste-to-Resource Solutions</td>
+																										</tr>
+																									</tbody>
+																								</table>
+
+																								<p style="font-size:17px;color:#121212;font-weight:350; text-align:left">Urban insights, fresh news, and innovative solutions on the <a>UND App</a>, check it out!</p> --><!-- <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+																									<tbody>
+																										<tr>
+																											<td>
+																											<table cellpadding="0" cellspacing="0" width="100%">
+																												<tbody>
+																													<tr>
+																														<td style="vertical-align: middle;">
+																														<div style="font-family: Lora, sans-serif; font-size: 12px; font-weight: 600; color: #333; line-height: 1.2; margin: 0;">URBAN NEWS DIGEST</div>
+
+																														<div style="font-family: Lora, sans-serif; font-size: 12px; font-weight: 400; color: #666; line-height: 1.2; margin: 8px 0 0 0;">SEPTEMBER 30, 2025</div>
+																														</td>
+<td style="width: 40px;"><img alt="UND logo" src="https://xnd-prod-static-alt.s3.ap-south-1.amazonaws.com/und/und-logo.jpg" style="border-radius: 50px; width: 40px; height: 40px;" /></td>
+																													</tr>
+																												</tbody>
+																											</table>
+																											</td>
+																										</tr>
+																									</tbody>
+																								</table> -->
+
+																								<table style="font-size:17px;color:#121212;font-weight:300; text-align:left;position:relative;margin-bottom:15px;">
+																									<tbody>
+																										<tr>
+																											<td>
+																											<table border="0" cellpadding="0" cellspacing="0">
+																												<tbody>
+																													<tr>
+																														<td><span style="font-size:16px;"><img src="https://email.fairfestevents.com/uploads/1759921910.png" style="border-radius: 50px; width: 60px; height: 60px;" /></span></td>
+																														<td width="15">&nbsp;</td>
+																														<td style="text-decoration:none; vertical-align:middle;" width="200"><span style="font-size:16px;"><strong>Richa Malhotra</strong><br />
+																														From Urban News Digest</span></td>
+																													</tr>
+																												</tbody>
+																											</table>
+																											</td>
+																											<td width="30">&nbsp;</td>
+																											<td>
+																											<table border="0" cellpadding="0" cellspacing="0">
+																												<tbody>
+																													<tr>
+																														<td><span style="font-size:16px;"><img src="https://email.fairfestevents.com/uploads/1759921676.jpg" style="border-radius: 50px; width: 60px; height: 60px;" /></span></td>
+																														<td width="15">&nbsp;</td>
+																														<td style="text-decoration:none; vertical-align:middle;" width="200"><span style="font-size:16px;"><strong>Riddhi Baheti</strong><br />
+																														From Urban News Digest</span></td>
+																													</tr>
+																												</tbody>
+																											</table>
+																											</td>
+																										</tr>
+																									</tbody>
+																								</table>
+																								</td>
+																								<td width="30">&nbsp;</td>
+																							</tr>
+																							<tr>
+																								<td width="30">&nbsp;</td>
+																								<td height="15">&nbsp;</td>
+																								<td width="30">&nbsp;</td>
+																							</tr>
+																						</tbody>
+																					</table>
+
+																					<hr style="color:#D3D3D3;background-color:#D3D3D3;width:90%;margin-top:10px;" /></td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+															</td>
+														</tr>
+													</tbody>
+												</table>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			<!--Table 4--><!--DIGEST-->
+
+			<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+				<tbody>
+					<tr>
+						<td valign="top">
+						<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="max-width:100%" width="670">
+							<tbody>
+								<tr>
+									<td>
+									<table cellpadding="0" cellspacing="0" style="max-width:100%" width="100%">
+										<tbody>
+											<tr>
+												<td>
+												<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+													<tbody>
+														<tr>
+														</tr>
+													</tbody>
+												</table>
+
+												<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+													<tbody>
+														<tr>
+															<td valign="top">
+															<table align="left" border="0" cellpadding="0" cellspacing="0">
+																<tbody>
+																	<tr>
+																		<td valign="top">
+																		<table align="left" border="0" cellpadding="0" cellspacing="0">
+																			<tbody>
+																				<tr>
+																					<td width="30"><img alt="" border="0" class="CToWUd" height="1" style="display:block" width="1" /></td>
+																					<td style="vertical-align:top;">
+																					<p style="margin: 24px 0; text-align: left; font-family: 'SF Pro Display', -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; font-size: 27px; line-height: 30px; font-weight: bold; color: #363737;">Big Story</p>
+
+																					<p style="margin: 24px 0 5px 0; text-align: left; font-family: 'SF Pro Display', -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; font-size: 24px; line-height: 30px; font-weight: bolder; color: #363737;">India&rsquo;s Next Mobility Leap: Metro Growth, EV Infrastructure and New Urban Systems</p>
+																					</td>
+																					<td width="30"><img alt="" border="0" class="CToWUd" height="1" src="https://www.travelnewsdigest.in/wp-content/uploads/2020/05/spacer.gif" style="display:block" width="1" /></td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																	<tr>
+																		<td valign="top">
+																		<table align="center" border="0" cellpadding="0" cellspacing="0">
+																			<tbody>
+																				<tr>
+																					<td width="30"><img alt="" border="0" class="CToWUd" height="1" src="https://www.travelnewsdigest.in/wp-content/uploads/2020/05/spacer.gif" style="display:block" width="1" /></td>
+																					<td width="30"><img alt="" border="0" class="CToWUd" height="1" src="https://www.travelnewsdigest.in/wp-content/uploads/2020/05/spacer.gif" style="display:block" width="1" /></td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+
+															<table border="0" cellpadding="0" cellspacing="0" width="670">
+																<tbody>
+																	<tr>
+																		<td height="30">
+																		<table cellpadding="0" cellspacing="0" style="min-width:100%" width="100%">
+																			<tbody>
+																				<tr>
+																					<td>
+																					<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="max-width:670px" width="670">
+																						<tbody>
+																							<tr>
+																								<td width="30">&nbsp;</td>
+																								<td class="left-right" style="margin: 16px 0;text-decoration:none;color:#121212;font-family: 'SF Pro Display', -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';font-size:16px;line-height:24px;vertical-align:middle;font-weight:300;">
+																								<p><!-- x-tinymce/html --></p>
+
+																								<p>India&rsquo;s cities witnessed&nbsp;a major leap in clean and future-ready mobility this week, with metro expansions, EV network growth, and electric-first transport plans reshaping how urban India will move over the next decade.</p>
+
+																								<p><a href="https://news.getdailybrief.com/digests/pune-metro-phase-2-approved-316km-expansion-to-ease-traffic-boost-connectivity" target="_blank"><img alt="" src="https://xnd-prod-static-alt.s3.ap-south-1.amazonaws.com/opinion/digest_media/digest_image_fd9522e49ae644e4894334f4ed302065.png" style="width: 600px;" /></a></p>
+
+																								<p><strong>Key Highlights:</strong></p>
+
+																								<ul>
+																									<li><a href="https://news.getdailybrief.com/digests/bengaluru-infrastructure-building-bengaluru-20-city-bets-whopping-rs-15-lakh-crore-on-its-infrastructure">Bengaluru announced a ₹1.5 lakh crore infrastructure push</a>, its biggest yet, spanning new metro lines, elevated corridors, suburban rail integration, and major junction redesigns, aimed at decongesting the city and delivering a multimodal, high-capacity mobility network</li>
+																									<li>
+																									<p><a href="https://news.getdailybrief.com/digests/pune-metro-phase-2-approved-316km-expansion-to-ease-traffic-boost-connectivity">Pune received Centre&nbsp;approval for a 31.6 km metro corridor</a> with 28 elevated stations, marking the city&rsquo;s largest single-phase transit expansion and strengthening links between residential zones, IT hubs and emerging growth corridors.</p>
+																									</li>
+																								</ul>
+
+																								<ul>
+																									<li>
+																									<p>Telangana unveiled a roadmap to achieve <a href="https://news.getdailybrief.com/digests/telangana-targets-net-zero-future-100-electric-transport-greener-cities-by-2047">100% electric public transport by 2047</a>, focusing on full bus fleet electrification, dense charging networks, greener streetscapes, and climate-aligned mobility planning across all major cities.</p>
+																									</li>
+																									<li>
+																									<p>India&rsquo;s EV charging ecosystem received two significant boosts:</p>
+
+																									<p><a href="https://news.getdailybrief.com/digests/tesla-to-expand-india-footprint-plans-charging-network-across-major-cities">Tesla expanded its charging network in India</a>, alongside the Model Y launch, strengthening long-range EV viability and signalling deeper market entry.</p>
+
+																									<p><a href="http://news.getdailybrief.com/digests/mahindra-to-set-up-250-ev-charging-stations-along-highways-by-2027">Mahindra will set up 250 EV fast-charging stations</a> along national highways by 2027, enabling seamless inter-city EV travel and supporting the growth of homegrown electric mobility.</p>
+																									</li>
+																									<li>
+																									<p><a href="https://news.getdailybrief.com/digests/how-maharashtras-upcoming-pod-taxis-aim-to-fix-daily-commuter-pain">Maharashtra is preparing to build India&rsquo;s first pod-taxi corridor</a>, adding an innovative layer to urban mobility planning. The proposed autonomous, elevated, on-demand system aims to offer last-mile connectivity with minimal land footprint, representing a step toward new-age transit technologies in Indian cities.</p>
+
+																									<p>&nbsp;</p>
+																									</li>
+																								</ul>
+																								</td>
+																								<td width="30">&nbsp;</td>
+																							</tr>
+																						</tbody>
+																					</table>
+																					</td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+															</td>
+														</tr>
+													</tbody>
+												</table>
+												<!-- <table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+													<tbody>
+														<tr>
+															<td valign="top">
+															<hr style="color:#D3D3D3;background-color:#D3D3D3;width:90%;margin-top:10px;" />
+															<table align="left" border="0" cellpadding="0" cellspacing="0">
+																<tbody>
+																	<tr>
+																		<td valign="top">
+																		<table align="left" border="0" cellpadding="0" cellspacing="0">
+																			<tbody>
+																				<tr>
+																					<td width="30"> </td>
+																					<td style="vertical-align:top;"> </td>
+																					<td width="30"><img alt="" border="0" class="CToWUd" height="1" src="https://www.travelnewsdigest.in/wp-content/uploads/2020/05/spacer.gif" style="display:block" width="1" /></td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+
+															<table border="0" cellpadding="0" cellspacing="0" width="670">
+																<tbody>
+																	<tr>
+																		<td height="30">
+																		<table cellpadding="0" cellspacing="0" style="min-width:100%" width="100%">
+																			<tbody>
+																				<tr>
+																					<td>
+																					<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="max-width:670px" width="670">
+																						<tbody>
+																							<tr>
+																								<td width="30"> </td>
+																								<td class="left-right" style="margin: 16px 0;text-decoration:none;color:#121212;font-family: 'SF Pro Display', -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';font-size:16px;line-height:24px;vertical-align:middle;font-weight:300;"> </td>
+																								<td width="30"> </td>
+																							</tr>
+																						</tbody>
+																					</table>
+																					</td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+															</td>
+														</tr>
+													</tbody>
+												</table> -->
+
+												<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+													<tbody>
+														<tr>
+															<td valign="top">
+															<hr style="color:#D3D3D3;background-color:#D3D3D3;width:90%;margin-top:10px;" />
+															<table align="center" border="0" cellpadding="0" cellspacing="0">
+																<tbody>
+																	<tr>
+																		<td valign="top">
+																		<table align="left" border="0" cellpadding="0" cellspacing="0">
+																			<tbody>
+																				<tr>
+																				</tr>
+																			</tbody>
+																		</table>
+
+																		<table border="0" cellpadding="0" cellspacing="0" style="font-family: 'SF Pro Display', -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';">
+																			<tbody>
+																				<tr>
+																					<td width="30">&nbsp;</td>
+																					<td>
+																					<p><a href="https://municipalika.com/uic/" target="_blank"><img alt="" src="https://email.fairfestevents.com/uploads/1764846881.jpg" style="width: 100%;" /></a></p>
+																					</td>
+																					<td width="30">&nbsp;</td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+															</td>
+														</tr>
+													</tbody>
+												</table>
+
+												<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+													<tbody>
+														<tr>
+															<td valign="top">
+															<hr style="color:#D3D3D3;background-color:#D3D3D3;width:90%;margin-top:10px;" />
+															<table align="left" border="0" cellpadding="0" cellspacing="0">
+																<tbody>
+																	<tr>
+																		<td valign="top">
+																		<table align="left" border="0" cellpadding="0" cellspacing="0">
+																			<tbody>
+																				<tr>
+																					<td width="30"><img alt="" border="0" class="CToWUd" height="1" src="https://www.travelnewsdigest.in/wp-content/uploads/2020/05/spacer.gif" style="display:block" width="1" /></td>
+																					<td style="vertical-align:top;">
+																					<p style="margin: 24px 0 5px 0; text-align: left; font-family: 'SF Pro Display', -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; font-size: 27px; line-height: 30px; font-weight: bolder; color: #363737;">In Case You Missed It</p>
+																					</td>
+																					<td width="30"><img alt="" border="0" class="CToWUd" height="1" src="https://www.travelnewsdigest.in/wp-content/uploads/2020/05/spacer.gif" style="display:block" width="1" /></td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+
+															<table border="0" cellpadding="0" cellspacing="0" width="670">
+																<tbody>
+																	<tr>
+																		<td height="30">
+																		<table cellpadding="0" cellspacing="0" style="min-width:100%" width="100%">
+																			<tbody>
+																				<tr>
+																					<td>
+																					<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="max-width:670px" width="670">
+																						<tbody>
+																							<tr>
+																								<td width="30">&nbsp;</td>
+																								<td class="left-right" style="margin: 16px 0;text-decoration:none;color:#121212;font-family: 'SF Pro Display', -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';font-size:16px;line-height:24px;vertical-align:middle;font-weight:300;">
+																								<p>&nbsp;</p>
+
+																								<ul>
+																									<li><a href="https://news.getdailybrief.com/digests/bihars-bold-move-state-to-develop-11-new-greenfield-townships-ushering-in-planned-urban-growth-and-modern-infrastructure">Bihar announced 11 new greenfield townships</a> with integrated housing, utilities and commercial infrastructure designed to ease pressure on existing cities and drive regional growth.<br />
+																									&nbsp;</li>
+																									<li>Tiruchi Corporation accelerated installation of smart water meters as part of its <a href="https://news.getdailybrief.com/digests/tiruchi-corporation-speeds-up-smart-meter-installation-for-24x7-water-supply">24&times;7 supply mission</a>, covering high-consumption zones and leak-prone areas. Officials say the meters will enable real-time monitoring, reduced losses and better billing accuracy.<br />
+																									&nbsp;</li>
+																									<li><a href="https://news.getdailybrief.com/digests/nagpur-set-to-host-indias-largest-dry-anaerobic-msw-to-cbg-plant-by-march-2026">Nagpur will host India&rsquo;s largest dry anaerobic MSW-to-CBG plant</a> by March 2026, and simultaneously end fresh dumping at Bhandewadi while beautifying city hotspots through mass clean-up drives.<br />
+																									&nbsp;</li>
+																									<li>Odisha will build a <a href="https://news.getdailybrief.com/digests/odisha-to-get-rs-300cr-state-of-the-art-disaster-management-building-in-bhubaneswar">₹300 crore state-of-the-art Disaster Management Building</a> in Bhubaneswar, designed to coordinate multi-hazard response, early warning and emergency operations.<br />
+																									&nbsp;</li>
+																									<li>Nagpur&nbsp;extended its <a href="https://news.getdailybrief.com/digests/33-more-vidarbha-villages-brought-under-govts-smart-scheme">Smart Village/Scheme to 33 more villages</a> in Vidarbha, integrating digital access, modern utilities and basic infrastructure.</li>
+																								</ul>
+																								</td>
+																								<td width="30">&nbsp;</td>
+																							</tr>
+																						</tbody>
+																					</table>
+																					</td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+
+															<hr style="color:#D3D3D3;background-color:#D3D3D3;width:90%;margin-top:10px;" />
+															<table align="left" border="0" cellpadding="0" cellspacing="0">
+																<tbody>
+																	<tr>
+																		<td valign="top">
+																		<table align="left" border="0" cellpadding="0" cellspacing="0">
+																			<tbody>
+																				<tr>
+																					<td width="30"><img alt="" border="0" class="CToWUd" height="1" src="https://www.travelnewsdigest.in/wp-content/uploads/2020/05/spacer.gif" style="display:block" width="1" /></td>
+																					<td style="vertical-align:top;">
+																					<p style="margin: 24px 0 5px 0; text-align: left; font-family: 'SF Pro Display', -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; font-size: 27px; line-height: 30px; font-weight: bolder; color: #363737;">Innovation Spotlight</p>
+																					</td>
+																					<td width="30"><img alt="" border="0" class="CToWUd" height="1" src="https://www.travelnewsdigest.in/wp-content/uploads/2020/05/spacer.gif" style="display:block" width="1" /></td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+
+															<table border="0" cellpadding="0" cellspacing="0" width="670">
+																<tbody>
+																	<tr>
+																		<td height="30">
+																		<table cellpadding="0" cellspacing="0" style="min-width:100%" width="100%">
+																			<tbody>
+																				<tr>
+																					<td>
+																					<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="max-width:670px" width="670">
+																						<tbody>
+																							<tr>
+																								<td width="30">&nbsp;</td>
+																								<td class="left-right" style="margin: 16px 0;text-decoration:none;color:#121212;font-family: 'SF Pro Display', -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';font-size:16px;line-height:24px;vertical-align:middle;font-weight:300;">
+																								<p><span style="font-size:14px;"><em data-end="240" data-start="162">Showcasing breakthrough ideas and smart solutions transforming urban living.</em></span></p>
+
+																								<p><strong>CEPT Student Proposes &lsquo;Unhackable&rsquo; Urban Data System Using Water Pipelines </strong></p>
+																								<a href="https://news.getdailybrief.com/digests/ahmedabad-cept-student-designs-unhackable-system-turns-pipes-into-data-network"><img alt="" src="https://xnd-prod-static-alt.s3.ap-south-1.amazonaws.com/opinion/digest_media/125664609.avif" style="width: 600px;" /></a>
+
+																								<p>A CEPT University student in Ahmedabad has developed an <a href="https://news.getdailybrief.com/digests/ahmedabad-cept-student-designs-unhackable-system-turns-pipes-into-data-network">&ldquo;unhackable&rdquo; data transmission system</a> that uses existing water pipelines as secure conduits for information flow. By sending signals through insulated pipes rather than exposed fibre networks, the technology eliminates common cyberattack entry points and shields urban systems from tampering.</p>
+
+																								<p>The prototype aims to safeguard smart-city platforms, utility networks and real-time civic operations. With urban administrations expanding IoT devices, CCTV networks and automated governance systems, this pipe-based communication model offers a low-cost, hard-to-breach alternative that could redefine how Indian cities build cyber-resilient infrastructure.</p>
+
+																								<hr />
+																								<p><em>This newsletter is published by <a href="https://municipalika.com/"><span style="font-weight: 700;">Municipalika</span></a>, India&#39;s oldest &amp; largest trade show and conference on Safe, Smart &amp; Sustainable City Solutions. </em></p>
+																								</td>
+																								<td width="30">&nbsp;</td>
+																							</tr>
+																						</tbody>
+																					</table>
+																					</td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+															</td>
+														</tr>
+													</tbody>
+												</table>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+
+									<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+										<tbody>
+											<tr>
+												<td valign="top">
+												<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="max-width:100%" width="670">
+													<tbody>
+														<tr>
+															<td>
+															<table cellpadding="0" cellspacing="0" style="max-width:100%" width="100%">
+																<tbody>
+																	<tr>
+																		<td>
+																		<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+																			<tbody>
+																				<tr>
+																				</tr>
+																			</tbody>
+																		</table>
+
+																		<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+																			<tbody>
+																				<tr>
+																					<td valign="top">
+																					<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="max-width:100%" width="670">
+																						<tbody>
+																							<tr>
+																								<td>
+																								<table cellpadding="0" cellspacing="0" style="max-width:100%" width="100%">
+																									<tbody>
+																										<tr>
+																											<td>
+																											<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+																												<tbody>
+																													<tr>
+																													</tr>
+																												</tbody>
+																											</table>
+
+																											<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+																												<tbody>
+																													<tr>
+																														<td valign="top">
+																														<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="max-width:100%" width="670">
+																															<tbody>
+																																<tr>
+																																	<td>
+																																	<table cellpadding="0" cellspacing="0" style="max-width:100%" width="100%">
+																																		<tbody>
+																																			<tr>
+																																				<td>
+																																				<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+																																					<tbody>
+																																						<tr>
+																																						</tr>
+																																					</tbody>
+																																				</table>
+
+																																				<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+																																					<tbody>
+																																						<tr>
+																																							<td valign="top">
+																																							<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="max-width:100%" width="670">
+																																								<tbody>
+																																									<tr>
+																																										<td>
+																																										<table cellpadding="0" cellspacing="0" style="max-width:100%" width="100%">
+																																											<tbody>
+																																												<tr>
+																																													<td>
+																																													<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+																																														<tbody>
+																																															<tr>
+																																															</tr>
+																																														</tbody>
+																																													</table>
+
+																																													<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+																																														<tbody>
+																																															<tr>
+																																																<td valign="top">
+																																																<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="max-width:100%" width="670">
+																																																	<tbody>
+																																																		<tr>
+																																																			<td>
+																																																			<table cellpadding="0" cellspacing="0" style="max-width:100%" width="100%">
+																																																				<tbody>
+																																																					<tr>
+																																																						<td>
+																																																						<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="670">
+																																																							<tbody>
+																																																								<tr>
+																																																									<td valign="top">
+																																																									<table border="0" cellpadding="0" cellspacing="0" width="670">
+																																																										<tbody>
+																																																											<tr>
+																																																												<td valign="top">
+																																																												<hr style="color:#D3D3D3;background-color:#D3D3D3;width:90%;margin-top:10px;" />
+																																																												<table align="center" border="0" cellpadding="0" cellspacing="0">
+																																																													<tbody>
+																																																														<tr>
+																																																														</tr>
+																																																														<tr>
+																																																															<td width="30"><img alt="" border="0" class="CToWUd" height="1" src="https://www.travelnewsdigest.in/wp-content/uploads/2020/05/spacer.gif" style="display:block" width="1" /></td>
+																																																															<td class="left-right" style="padding-bottom:30px; margin: 16px 0;text-decoration:none;color:#121212;font-family: 'SF Pro Display', -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';font-size:16px;line-height:24px;vertical-align:middle;font-weight:300;"><em>Hi, we are team UND, the people behind Urban News Digest. Tell us what urban issue you&#39;d like to see featured and don&#39;t forget to spread the word. Write to us at </em><strong><em style="text-decoration: underline; color: #1255CC; font-weight: 700;">richa@fairfest.in</em></strong><em> or </em><strong><em style="text-decoration: underline; color: #1255CC; font-weight: 700;">riddhi@fairfest.in </em></strong><em>and share your thoughts.</em></td>
+																																																															<td width="30"><img alt="" border="0" class="CToWUd" height="1" src="https://www.travelnewsdigest.in/wp-content/uploads/2020/05/spacer.gif" style="display:block" width="1" /></td>
+																																																														</tr>
+																																																													</tbody>
+																																																												</table>
+																																																												</td>
+																																																											</tr>
+																																																										</tbody>
+																																																									</table>
+																																																									</td>
+																																																								</tr>
+																																																							</tbody>
+																																																						</table>
+																																																						</td>
+																																																					</tr>
+																																																				</tbody>
+																																																			</table>
+																																																			</td>
+																																																		</tr>
+																																																	</tbody>
+																																																</table>
+																																																</td>
+																																															</tr>
+																																														</tbody>
+																																													</table>
+																																													</td>
+																																												</tr>
+																																											</tbody>
+																																										</table>
+																																										</td>
+																																									</tr>
+																																								</tbody>
+																																							</table>
+																																							</td>
+																																						</tr>
+																																					</tbody>
+																																				</table>
+																																				<!--Table 8	-->
+
+																																				<table border="0" cellpadding="0" cellspacing="0" width="100%">
+																																					<tbody>
+																																						<tr>
+																																							<td>
+																																							<table cellpadding="0" cellspacing="0" style="min-width:100%" width="100%">
+																																								<tbody>
+																																									<tr>
+																																										<td>
+																																										<div style="min-width:100%;width:100%;">
+																																										<table style="width:100%;max-width:670px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px;padding-bottom:20px;padding-top:20px;color:#ffffff;line-height:1.4;background-color:#005083">
+																																											<tbody>
+																																												<tr>
+																																													<td>
+																																													<div style="text-align:center;margin-top:10px;margin-bottom:10px">
+																																													<div style="padding-top:5px;padding-right:0;padding-bottom:0;padding-left:0;margin-top:15px;font-size:12px;text-align:center;">
+																																													<table border="0" cellpadding="0" cellspacing="0" style="font-family: 'SF Pro Display', -apple-system-headline, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';">
+																																														<tbody>
+																																															<tr>
+																																																<td>
+																																																<p><a href="https://municipalika.com/"><img alt="Municipalika logo" src="https://email.fairfestevents.com/uploads/1759927488.png" style="width: 100%; height: auto;" /></a></p>
+																																																</td>
+																																															</tr>
+																																														</tbody>
+																																													</table>
+																																													</div>
+
+																																													<div style="padding-top:5px;padding-right:0;padding-bottom:0;padding-left:0;margin-top:15px;font-size:12px;text-align:center;">Sent by <a class="link" href="https://municipalika.com/" style="color:#ffffff !important;" target="_blank">Urban News Digest</a> &middot; 305, 3rd Floor, The Summit Business Bay, Near WEH Metro Station,<br />
+																																													Off Andheri - Kurla Road, Mumbai &ndash; 400093.</div>
+																																													</div>
+
+																																													<div style="text-align: center;padding-top: 10px;"><a href="https://www.facebook.com/Municipalika" style="display: inline-block;" target="_blank"><img alt="Facebook" src="https://ttfotm.com/media_files/50X50IconsFacebook.png" style="width: 25px;padding: 5px;border-radius: 10px;" /> </a> <a href="https://www.instagram.com/municipalika/" style="display: inline-block;" target="_blank"> <img alt="Instagram" src="https://ttfotm.com/media_files/50X50IconsInstagram.png" style="width: 25px;padding: 5px;border-radius: 10px;" /> </a> <a href="https://x.com/Municipalika" style="display: inline-block;" target="_blank"> <img alt="Twitter" src="https://ttfotm.com/media_files/50X50Icons-Twitter.png" style="width: 25px;padding: 5px;border-radius: 10px;" /> </a> <a href="https://www.linkedin.com/showcase/municipalika/posts/?feedView=all" style="display: inline-block;" target="_blank"> <img alt="LinkedIn" src="https://ttfotm.com/media_files/50X50IconsLinkedIn.png" style="width: 25px;padding: 5px;border-radius: 10px;" /> </a></div>
+																																													</td>
+																																												</tr>
+																																											</tbody>
+																																										</table>
+																																										</div>
+																																										</td>
+																																									</tr>
+																																								</tbody>
+																																							</table>
+																																							</td>
+																																						</tr>
+																																					</tbody>
+																																				</table>
+
+																																				<p style="text-align: center;"><a href="{{UNSUBSCRIBE_URL}}" style="color:#ffffff;text-decoration:underline;font-size:14px;"><strong>Unsubscribe here</strong></a></p>
+																																				</td>
+																																			</tr>
+																																		</tbody>
+																																	</table>
+																																	</td>
+																																</tr>
+																															</tbody>
+																														</table>
+																														</td>
+																													</tr>
+																												</tbody>
+																											</table>
+																											</td>
+																										</tr>
+																									</tbody>
+																								</table>
+																								</td>
+																							</tr>
+																						</tbody>
+																					</table>
+																					</td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+															</td>
+														</tr>
+													</tbody>
+												</table>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+	</tbody>
+</table>
+</body>
+</html>
